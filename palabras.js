@@ -1,0 +1,1 @@
+{"name":"dibujalar","version":"1.0.0","author":"mpsanchez18@gmail.com","license":"SEE LICENSE IN LICENSE","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.19.2","socket.io":"^4.7.5"}}

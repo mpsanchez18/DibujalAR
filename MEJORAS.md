@@ -43,6 +43,15 @@ Juego web multijugador de dibujar y adivinar con palabras argentinas. Node.js, E
 ### Corrección
 - [ ] Al terminar la partida, limpiar la pista (hoy quedan los guiones en pantalla).
 
+### 6. Modos de juego
+- Todos contra todos: máximo 10 participantes por sala.
+- Dos equipos: la sala asigna los equipos automáticamente y los mantiene equilibrados.
+- El primer equipo y su primer dibujante se eligen al azar.
+- Solo el equipo del turno puede adivinar; el equipo que espera no puede escribir.
+- Si aciertan, suman una victoria y sigue el mismo equipo con otro dibujante. Si se acaba el tiempo, juega el otro equipo.
+- Los dibujantes rotan por todos los integrantes de su equipo antes de repetir.
+- Gana el primer equipo que llega a 4 victorias (al mejor de 7).
+
 ## Restricciones
 - Mantener nombre, estilo, idioma (español rioplatense) y archivo `LICENSE`.
 - No agregar frameworks ni base de datos.
